@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W - Окна премиум класса</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">W</div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Главная</a>
+                <a href="#about" class="nav-link">О нас</a>
+                <a href="#catalog" class="nav-link">Каталог</a>
+                <a href="#calculator" class="nav-link">Калькулятор</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <button class="btn-primary" onclick="openModal()">Заказать</button>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section с слайдером -->
+    <section id="hero" class="hero">
+        <div class="slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1 class="hero-title">WINDOWS</h1>
+                    <p class="hero-subtitle">Premium minimalism</p>
+                    <p class="hero-desc">Современные окна для вашего дома</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="hero-title">QUALITY</h1>
+                    <p class="hero-subtitle">German engineering</p>
+                    <p class="hero-desc">Немецкое качество и надёжность</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="hero-title">COMFORT</h1>
+                    <p class="hero-subtitle">Your space</p>
+                    <p class="hero-desc">Уют и комфорт в каждой детали</p>
+                </div>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- О нас -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="about-container">
+            <!-- Левая часть -->
+            <div class="about-left">
+                <p class="about-label">КТО МЫ</p>
+                <h2 class="about-heading">О нашей<br>компании</h2>
+            </div>
+
+            <!-- Статистика -->
+            <div class="about-stats">
+                <div class="stat-card">
+                    <p class="stat-number">16</p>
+                    <p class="stat-text">лет на рынке</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-number">98%</p>
+                    <p class="stat-text">довольных<br>клиентов</p>
+                </div>
+            </div>
+
+            <!-- Правая часть - преимущества -->
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-line"></div>
+                    <div class="feature-content">
+                        <h4>Немецкий профиль</h4>
+                        <p>Используем профильные системы VEKA и REHAU — лидеров мирового рынка ПВХ.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-line"></div>
+                    <div class="feature-content">
+                        <h4>Собственный монтаж</h4>
+                        <p>Штатные бригады, сертифицированные по ГОСТ, гарантия 7 лет на работы.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-line"></div>
+                    <div class="feature-content">
+                        <h4>Замер за 24 часа</h4>
+                        <p>Бесплатный выезд специалиста в день обращения по Москве и области.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Что нового -->
+<section class="section-new">
+    <div class="new-container">
+        <div class="new-header">
+            <div>
+                <p class="new-label">НОВИНКИ СЕЗОНА</p>
+                <h2 class="new-title">Что нового?</h2>
+            </div>
+            <button class="new-link" onclick="scrollToSection('catalog')">
+                Вся коллекция
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="new-grid">
+            <!-- Карточка 1 -->
+            <div class="new-card">
+                <img src="https://images.unsplash.com/photo-1541848212-388760a351b9?w=700&h=880&fit=crop" alt="Белое классическое" class="new-card-img">
+                <div class="new-card-overlay"></div>
+                <div class="new-card-content">
+                    <p class="new-card-number">01 / Новинка</p>
+                    <h3 class="new-card-title">Белое классическое</h3>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="new-card">
+                <img src="https://images.unsplash.com/photo-1758801305205-edbf3de97b1b?w=700&h=880&fit=crop" alt="Арочное историческое" class="new-card-img">
+                <div class="new-card-overlay"></div>
+                <div class="new-card-content">
+                    <p class="new-card-number">02 / Новинка</p>
+                    <h3 class="new-card-title">Арочное<br>историческое</h3>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="new-card">
+                <img src="https://images.unsplash.com/photo-1776362355123-ca966d36e29c?w=700&h=880&fit=crop" alt="Панорамное чёрное" class="new-card-img">
+                <div class="new-card-overlay"></div>
+                <div class="new-card-content">
+                    <p class="new-card-number">03 / Новинка</p>
+                    <h3 class="new-card-title">Панорамное чёрное</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Каталог -->
+<section id="catalog" class="section-catalog">
+    <div class="catalog-container">
+        <div class="catalog-header">
+            <div>
+                <p class="catalog-label">АССОРТИМЕНТ</p>
+                <h2 class="catalog-title">Каталог</h2>
+            </div>
+        </div>
+
+        <div class="catalog-grid">
+            <!-- Карточка 1 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1541848212-388760a351b9?w=600&h=480&fit=crop" alt="Классическое окно" class="card-img">
+                    <span class="card-tag">Популярное</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Классический двустворчатый</h3>
+                        <p class="card-price">от 18 400 ₽</p>
+                    </div>
+                    <p class="card-desc">Тёплый профиль, двухкамерный стеклопакет, энергосбережение класса А.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1776362355123-ca966d36e29c?w=600&h=480&fit=crop" alt="Панорамное окно" class="card-img">
+                    <span class="card-tag">Хит</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Панорамное остекление</h3>
+                        <p class="card-price">от 64 000 ₽</p>
+                    </div>
+                    <p class="card-desc">Алюминиевая система, безрамное остекление, максимум света.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1758801305205-edbf3de97b1b?w=600&h=480&fit=crop" alt="Арочное окно" class="card-img">
+                    <span class="card-tag">Архитектурное</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Арочное окно</h3>
+                        <p class="card-price">от 32 000 ₽</p>
+                    </div>
+                    <p class="card-desc">Полукруглый верх, изогнутый профиль под заказ, исторический стиль.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1758800601097-623e9afe945b?w=600&h=480&fit=crop" alt="Французский балкон" class="card-img">
+                    <span class="card-tag">Эксклюзив</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Французский балкон</h3>
+                        <p class="card-price">от 42 000 ₽</p>
+                    </div>
+                    <p class="card-desc">Остекление от пола до потолка, кованые элементы, европейский шик.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Карточка 5 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1710883734891-93709398496d?w=600&h=480&fit=crop" alt="Чёрное панорамное" class="card-img">
+                    <span class="card-tag">Премиум</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Чёрное панорамное</h3>
+                        <p class="card-price">от 78 000 ₽</p>
+                    </div>
+                    <p class="card-desc">Матовый антрацит, скрытые петли, максимальный тепловой контур.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+            <div class="catalog-card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1758800601654-d8b262d585b9?w=600&h=480&fit=crop" alt="Угловое остекление" class="card-img">
+                    <span class="card-tag">Архитектурное</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-top">
+                        <h3 class="card-name">Угловое остекление</h3>
+                        <p class="card-price">от 95 000 ₽</p>
+                    </div>
+                    <p class="card-desc">Безопорный угол 90°, структурный клей, вид без переплётов.</p>
+                    <button class="card-btn">
+                        <span>Подробнее</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M3.33333 8H12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round"/>
+                            <path d="M8 3.33333L12.6667 8L8 12.6667" stroke="currentColor" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Калькулятор -->
+<section id="calculator" class="section-calc">
+    <div class="calc-container">
+        <div class="calc-left">
+            <p class="calc-label">ОНЛАЙН-РАСЧЁТ</p>
+            <h2 class="calc-title">Калькулятор<br>стоимости</h2>
+            <p class="calc-desc">Рассчитайте ориентировочную стоимость за 30 секунд. Точная цена — после бесплатного замера.</p>
+            
+            <div class="calc-result">
+                <p class="result-label">ИТОГОВАЯ СТОИМОСТЬ</p>
+                <p class="result-price" id="calcPrice">39 600 ₽</p>
+                <p class="result-details" id="calcDetails">Двустворчатое · 1200×1400 мм</p>
+            </div>
+        </div>
+
+        <div class="calc-right">
+            <!-- Тип окна -->
+            <div class="calc-field">
+                <label class="calc-field-label">ТИП ОКНА</label>
+                <div class="calc-select">
+                    <button class="calc-select-btn" id="windowTypeBtn" onclick="toggleDropdown('windowType')">
+                        <span id="windowTypeValue">Двустворчатое</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 6L8 10L12 6" stroke="#3A2A22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="calc-dropdown" id="windowTypeDropdown">
+                        <button onclick="selectOption('windowType', 'Двустворчатое')">Двустворчатое</button>
+                        <button onclick="selectOption('windowType', 'Трёхстворчатое')">Трёхстворчатое</button>
+                        <button onclick="selectOption('windowType', 'Панорамное')">Панорамное</button>
+                        <button onclick="selectOption('windowType', 'Арочное')">Арочное</button>
+                        <button onclick="selectOption('windowType', 'Французский балкон')">Французский балкон</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Размеры -->
+            <div class="calc-sizes">
+                <div class="calc-size">
+                    <div class="calc-size-header">
+                        <label>ШИРИНА (ММ)</label>
+                        <span id="widthDisplay">1200</span>
+                    </div>
+                    <input type="range" min="600" max="3000" value="1200" step="100" id="widthSlider" oninput="updateCalc()">
+                    <div class="calc-range-labels">
+                        <span>600</span>
+                        <span>3000</span>
+                    </div>
+                </div>
+
+                <div class="calc-size">
+                    <div class="calc-size-header">
+                        <label>ВЫСОТА (ММ)</label>
+                        <span id="heightDisplay">1400</span>
+                    </div>
+                    <input type="range" min="600" max="3000" value="1400" step="100" id="heightSlider" oninput="updateCalc()">
+                    <div class="calc-range-labels">
+                        <span>600</span>
+                        <span>3000</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тип стеклопакета -->
+            <div class="calc-field">
+                <label class="calc-field-label">ТИП СТЕКЛОПАКЕТА</label>
+                <div class="calc-select">
+                    <button class="calc-select-btn" id="glassTypeBtn" onclick="toggleDropdown('glassType')">
+                        <span id="glassTypeValue">Двухкамерный (4-10-4-10-4)</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M4 6L8 10L12 6" stroke="#3A2A22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="calc-dropdown" id="glassTypeDropdown">
+                        <button onclick="selectOption('glassType', 'Однокамерный (4-10-4)')">Однокамерный (4-10-4)</button>
+                        <button onclick="selectOption('glassType', 'Двухкамерный (4-10-4-10-4)')">Двухкамерный (4-10-4-10-4)</button>
+                        <button onclick="selectOption('glassType', 'Энергосберегающий i-стекло')">Энергосберегающий i-стекло</button>
+                        <button onclick="selectOption('glassType', 'Мультифункциональный')">Мультифункциональный</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Цвет профиля -->
+            <div class="calc-field">
+                <label class="calc-field-label">ЦВЕТ ПРОФИЛЯ</label>
+                <div class="calc-colors">
+                    <button class="calc-color-btn active" data-color="Белый" onclick="selectColor(this)">Белый</button>
+                    <button class="calc-color-btn" data-color="Антрацит (RAL 7016)" onclick="selectColor(this)">Антрацит (RAL 7016)</button>
+                    <button class="calc-color-btn" data-color="Чёрный (RAL 9005)" onclick="selectColor(this)">Чёрный (RAL 9005)</button>
+                    <button class="calc-color-btn" data-color="Дуб золотой" onclick="selectColor(this)">Дуб золотой</button>
+                    <button class="calc-color-btn" data-color="Тёмный орех" onclick="selectColor(this)">Тёмный орех</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- FAQ с аккордеоном -->
+    <section id="faq" class="section">
+        <div class="container-small">
+            <h2 class="section-title">Частые вопросы</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>Какая гарантия на окна?</span>
+                        <span class="accordion-icon">›</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Мы предоставляем гарантию от 5 до 10 лет в зависимости от типа окна. На установку — 3 года.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>Сколько времени занимает установка?</span>
+                        <span class="accordion-icon">›</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Установка одного стандартного окна занимает 2-3 часа. При заказе нескольких окон — 1 рабочий день.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>Делаете ли вы замеры бесплатно?</span>
+                        <span class="accordion-icon">›</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Да, выезд замерщика абсолютно бесплатный. Мастер приедет в удобное для вас время.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" onclick="toggleAccordion(this)">
+                        <span>Какие способы оплаты доступны?</span>
+                        <span class="accordion-icon">›</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Мы принимаем наличные, банковские карты и предоставляем рассрочку на 12 месяцев без процентов.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>WINDOWS CO.</h3>
+                <p>Окна премиум-класса с 2009 года</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>+7 (495) 123-45-67<br>info@windows-co.ru<br>Москва, ул. Примерная, 123</p>
+            </div>
+            <div class="footer-col">
+                <h4>Режим работы</h4>
+                <p>Пн-Пт: 9:00 - 20:00<br>Сб-Вс: 10:00 - 18:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 WINDOWS CO. Все права защищены.
+        </div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <h2 class="modal-title">Заказать звонок</h2>
+
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label>Имя</label>
+                    <input type="text" required placeholder="Иван Иванов">
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" required placeholder="+7 (999) 123-45-67">
+                </div>
+                <div class="form-group">
+                    <label>Комментарий</label>
+                    <textarea rows="3" placeholder="Опишите ваш запрос"></textarea>
+                </div>
+                <button type="submit" class="btn-full" id="submitBtn">
+                    <span id="btnText">Отправить заявку</span>
+                    <span id="btnLoader" class="loader hidden"></span>
+                </button>
+            </form>
+
+            <div id="successMessage" class="success-message hidden">
+                <div class="success-icon">✓</div>
+                <h3>Спасибо!</h3>
+                <p>Мы свяжемся с вами в ближайшее время</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
